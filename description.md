@@ -1,0 +1,2 @@
+Welcome to the Agriculture wiki!
+POUR notre projet qui a pour théme la creation d'un site e-commerce dans le domaine de l'agriculture en mettant en place des outils, de produit agricolt a la porté de cultivateur pour mieux facilité la vente et l'achat de tout produit agricolt.
