@@ -1,0 +1,1 @@
+Ce cite a pour nom High business of produit farm qui a pour but d'aider les paysans à la vente de leurs produits, d'acheter ou de commander ou de louer des produits et matériels agricole. En même temps c'est une site de conseils et de publicité dans le domaine de l'agriculture.  
